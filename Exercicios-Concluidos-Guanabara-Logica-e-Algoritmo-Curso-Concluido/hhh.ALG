@@ -1,0 +1,19 @@
+Algoritmo "semnome"
+
+Var
+   X, Y: INTEIRO
+
+PROCEDIMENTO SOMA()
+Inicio
+      ESCREVAL("REEBI O VALOR ",X)
+      ESCREVAL("RECEBI O VALOR ",Y)
+      ESCREVAL("A SOMA ENTRE OS DOIS E ", X + Y)
+FIMPROCEDIMENTO
+INICIO
+      ESCREVA("DIGITE O VALOR DE X: ")
+      LEIA(X)
+      ESCREVA("DIGITE O VALOR DE Y ")
+      LEIA(Y)
+      LIMPATELA()
+      SOMA()
+Fimalgoritmo

@@ -1,0 +1,49 @@
+Algoritmo "PROCEDIMENTO EXERCICIO 1 AULA 09"
+
+Var
+CONTAGEM: INTEIRO
+INICIOO, FIM: INTEIRO
+RESPOSTASEMULTILIDADE: CARACTERE
+
+PROCEDIMENTO CONTANDO()
+INICIO
+    SE (FIM > INICIOO) ENTAO
+     CONTAGEM <- INICIOO
+      ENQUANTO (CONTAGEM <= FIM) FACA
+               escreva(CONTAGEM,"..")
+               CONTAGEM <- CONTAGEM + 1
+      FIMENQUANTO
+    FIMSE
+
+    SE (INICIOO > FIM) ENTAO
+          CONTAGEM <- INICIOO
+      ENQUANTO (CONTAGEM >= FIM) FACA
+            escreva(CONTAGEM,"..")
+            CONTAGEM <- CONTAGEM - 1
+      FIMENQUANTO
+    FIMSE
+FIMPROCEDIMENTO
+
+
+PROCEDIMENTO MENU()
+INICIO
+  escreval("CONTAGEM INTELIGENTE")
+  escreval("--------------------")
+  escreva("INICIO: ")
+  leia(INICIOO)
+  escreva("FIM: ")
+  leia(FIM)
+  
+FIMPROCEDIMENTO
+
+
+Inicio
+MENU()
+CONTANDO()
+escrevaL("")
+leia(RESPOSTASEMULTILIDADE)
+MENU()
+CONTANDO()
+
+
+Fimalgoritmo

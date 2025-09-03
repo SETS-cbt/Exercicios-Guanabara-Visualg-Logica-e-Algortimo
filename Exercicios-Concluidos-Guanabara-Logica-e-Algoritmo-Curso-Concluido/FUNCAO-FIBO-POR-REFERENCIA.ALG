@@ -1,0 +1,30 @@
+Algoritmo "FUNCAO-FIBO-POR-REFERENCIA"
+
+Var
+T1: INTEIRO
+T2: INTEIRO
+T3: INTEIRO
+CONT: INTEIRO
+RESULTADO: INTEIRO
+
+FUNCAO FIBO(VAR T1, T2, T3: INTEIRO): INTEIRO
+INICIO
+     T3 <- T1 + T2
+          T1 <- T2
+          T2 <- T3
+          RETORNE T3
+FIMFUNCAO
+
+
+Inicio
+    T1 <- 0
+    T2 <- 1
+    ESCREVAL(T1)
+    ESCREVAL(T2)
+    PARA CONT <- 3 ATE 5 FACA
+         RESULTADO <- FIBO(T1,T2,T3)
+         ESCREVAL(RESULTADO)
+    FIMPARA
+
+
+Fimalgoritmo

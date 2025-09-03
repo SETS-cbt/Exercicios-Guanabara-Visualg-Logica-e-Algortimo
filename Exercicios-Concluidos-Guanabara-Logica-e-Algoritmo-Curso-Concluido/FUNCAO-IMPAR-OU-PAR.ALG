@@ -1,0 +1,22 @@
+Algoritmo "funcao-impar-ou-par"
+
+Var
+NUMERO: INTEIRO
+R: CARACTERE
+
+FUNCAO IMPAROUPAR(A: INTEIRO): CARACTERE
+INICIO
+    SE (A %2=0) entao
+    retorne ("O NUMERO SELECIONADO É PAR")
+    SENAO
+         retorne ("O NUMERO SELECIONADO É IMPAR")
+    FIMSE
+FIMFUNCAO
+
+Inicio
+    ESCREVAL("DIGITE UM NUMERO PARA SABER SE É PAR OU IMPAR")
+    LEIA(NUMERO)
+    R <- IMPAROUPAR(NUMERO)
+    ESCREVAL(R)
+
+Fimalgoritmo

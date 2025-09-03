@@ -1,0 +1,29 @@
+Algoritmo "PROCEDIMENTO
+
+Var
+   X, Y: INTEIRO
+   J, C: INTEIRO
+   T: CARACTERE
+   A, B:INTEIRO
+
+  PROCEDIMENTO SOMA(A, B:INTEIRO)
+  Inicio
+      ESCREVAL("REEBI O VALOR ",A)
+      ESCREVAL("RECEBI O VALOR ",B)
+      ESCREVAL("A SOMA ENTRE OS DOIS E ", A + B)
+  FIMPROCEDIMENTO
+
+INICIO
+      ESCREVA("DIGITE O VALOR DE X: ")
+      LEIA(X)
+      ESCREVA("DIGITE O VALOR DE Y ")
+      LEIA(Y)
+      LIMPATELA()
+      SOMA(X,Y)
+      ESCREVA("")
+      LEIA(T)
+      LIMPATELA
+      J <- 10
+      C <- 20
+      SOMA(J,C)
+Fimalgoritmo
